@@ -1,0 +1,4 @@
+# Windows/Linux CPU:
+# python -m pip install -r requirements-deep.txt --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2,<3
+torchvision>=0.17,<1
