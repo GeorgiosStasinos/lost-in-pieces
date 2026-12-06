@@ -1,0 +1,64 @@
+{
+  "grid": 3,
+  "seed": 0,
+  "mode": "deep",
+  "rotations": true,
+  "cost": 2.8536749109625816,
+  "seconds": 2.6565962650000756,
+  "metrics": {
+    "strict": {
+      "placement": 1.0,
+      "rotation": 1.0,
+      "joint": 1.0,
+      "neighbor": 1.0,
+      "oriented_neighbor": 1.0
+    },
+    "aligned": {
+      "placement": 1.0,
+      "rotation": 1.0,
+      "joint": 1.0,
+      "neighbor": 1.0,
+      "oriented_neighbor": 1.0
+    },
+    "alignment_ccw_degrees": 0
+  },
+  "F_adj": -2.8536749109625816,
+  "solution": [
+    {
+      "piece": 7,
+      "ccw_degrees": 90
+    },
+    {
+      "piece": 8,
+      "ccw_degrees": 270
+    },
+    {
+      "piece": 2,
+      "ccw_degrees": 90
+    },
+    {
+      "piece": 4,
+      "ccw_degrees": 180
+    },
+    {
+      "piece": 0,
+      "ccw_degrees": 180
+    },
+    {
+      "piece": 1,
+      "ccw_degrees": 180
+    },
+    {
+      "piece": 3,
+      "ccw_degrees": 180
+    },
+    {
+      "piece": 6,
+      "ccw_degrees": 180
+    },
+    {
+      "piece": 5,
+      "ccw_degrees": 180
+    }
+  ]
+}
