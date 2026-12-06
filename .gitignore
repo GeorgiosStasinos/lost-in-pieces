@@ -1,0 +1,15 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Generated output
+output/
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.streamlit/secrets.toml
